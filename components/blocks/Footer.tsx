@@ -89,7 +89,7 @@ export default function Footer() {
                 <div className="flex items-start gap-3">
                   <Phone size={18} className=" flex-shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-sm text-black/80">+91 9324624604</p>
+                    {/* <p className="text-sm text-black/80">+91 9324624604</p> */}
                     <p className="text-sm text-black/80">+91 73033 53566</p>
                   </div>
                 </div>
